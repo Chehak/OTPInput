@@ -1,0 +1,15 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.otp-container {
+  /* display:flex; */
+}
+.input-box {
+  height: 30px;
+  width: 30px;
+  padding: 5px;
+  margin: 5px;
+  text-align: center;
+  font-size: 25px;
+}
